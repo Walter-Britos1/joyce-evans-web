@@ -64,7 +64,7 @@ El proyecto utiliza una variable de entorno para definir la URL base de la API.
 Crear un archivo `.env` en la raíz del proyecto:
 
 ```env
-VITE_API_URL=https://back-end-joyce-evans-dashboard-production.up.railway.app/api
+VITE_API_URL=
 ```
 
 ### Variables disponibles
